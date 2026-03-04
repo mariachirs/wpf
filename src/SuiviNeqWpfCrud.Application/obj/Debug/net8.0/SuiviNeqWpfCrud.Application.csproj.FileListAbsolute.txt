@@ -1,0 +1,15 @@
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.csproj.AssemblyReference.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.AssemblyInfoInputs.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.AssemblyInfo.cs
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.csproj.CoreCompileInputs.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\bin\Debug\net8.0\SuiviNeqWpfCrud.Application.deps.json
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\bin\Debug\net8.0\SuiviNeqWpfCrud.Application.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\bin\Debug\net8.0\SuiviNeqWpfCrud.Application.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeq.28598D4D.Up2Date
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\refint\SuiviNeqWpfCrud.Application.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\SuiviNeqWpfCrud.Application.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Application\obj\Debug\net8.0\ref\SuiviNeqWpfCrud.Application.dll

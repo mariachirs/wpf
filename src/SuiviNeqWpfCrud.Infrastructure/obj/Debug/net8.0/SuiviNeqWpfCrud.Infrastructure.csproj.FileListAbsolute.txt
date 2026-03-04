@@ -1,0 +1,17 @@
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.AssemblyInfo.cs
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.deps.json
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Application.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Application.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeq.A1636848.Up2Date
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\refint\SuiviNeqWpfCrud.Infrastructure.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\SuiviNeqWpfCrud.Infrastructure.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Infrastructure\obj\Debug\net8.0\ref\SuiviNeqWpfCrud.Infrastructure.dll

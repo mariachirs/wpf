@@ -1,0 +1,114 @@
+<UserControl x:Class="SuiviNeqWpfCrud.Wpf.Views.SuiviNeqView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="12"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" LastChildFill="False">
+            <TextBlock Text="NEQ" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <TextBox Width="240"
+                     Text="{Binding Neq, UpdateSourceTrigger=PropertyChanged}"
+                     VerticalAlignment="Center"/>
+
+            <Button Content="Rechercher"
+                    Margin="10,0,0,0"
+                    Padding="12,6"
+                    Command="{Binding SearchCommand}"/>
+
+            <TextBlock Text="{Binding Status}"
+                       Margin="12,0,0,0"
+                       VerticalAlignment="Center"/>
+        </DockPanel>
+
+        <Border Grid.Row="2" BorderThickness="1" Padding="12" CornerRadius="6">
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#33000000"/>
+            </Border.BorderBrush>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="260"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.Resources>
+                    <Style TargetType="TextBlock" x:Key="Lbl">
+                        <Setter Property="FontWeight" Value="SemiBold"/>
+                        <Setter Property="Margin" Value="0,6,10,6"/>
+                    </Style>
+                    <Style TargetType="TextBlock" x:Key="Val">
+                        <Setter Property="Margin" Value="0,6,0,6"/>
+                    </Style>
+                </Grid.Resources>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Style="{StaticResource Lbl}" Text="OrganisationId"/>
+                <TextBlock Grid.Row="0" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.OrganisationId, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="0" Style="{StaticResource Lbl}" Text="NEQ"/>
+                <TextBlock Grid.Row="1" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.NEQ, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="2" Grid.Column="0" Style="{StaticResource Lbl}" Text="NomOrganisation"/>
+                <TextBlock Grid.Row="2" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.NomOrganisation, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="3" Grid.Column="0" Style="{StaticResource Lbl}" Text="CodeAcces"/>
+                <TextBlock Grid.Row="3" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.CodeAcces, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="4" Grid.Column="0" Style="{StaticResource Lbl}" Text="ID_Demande_Code_Acces"/>
+                <TextBlock Grid.Row="4" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.ID_Demande_Code_Acces, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="5" Grid.Column="0" Style="{StaticResource Lbl}" Text="Statut_Demande_Code_Acces"/>
+                <TextBlock Grid.Row="5" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.Statut_Demande_Code_Acces, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="6" Grid.Column="0" Style="{StaticResource Lbl}" Text="CodeStatutOrganisation"/>
+                <TextBlock Grid.Row="6" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.CodeStatutOrganisation, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="7" Grid.Column="0" Style="{StaticResource Lbl}" Text="Statut_Organisation"/>
+                <TextBlock Grid.Row="7" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.Statut_Organisation, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="8" Grid.Column="0" Style="{StaticResource Lbl}" Text="CodeTypeEtapeAdministrative"/>
+                <TextBlock Grid.Row="8" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.CodeTypeEtapeAdministrative, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="9" Grid.Column="0" Style="{StaticResource Lbl}" Text="Etape_Administrative"/>
+                <TextBlock Grid.Row="9" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.Etape_Administrative, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="10" Grid.Column="0" Style="{StaticResource Lbl}" Text="CodeStatutAdministratif"/>
+                <TextBlock Grid.Row="10" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.CodeStatutAdministratif, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="11" Grid.Column="0" Style="{StaticResource Lbl}" Text="Statut_Administratif"/>
+                <TextBlock Grid.Row="11" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.Statut_Administratif, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="12" Grid.Column="0" Style="{StaticResource Lbl}" Text="DossierId"/>
+                <TextBlock Grid.Row="12" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.DossierId, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="13" Grid.Column="0" Style="{StaticResource Lbl}" Text="CodeStatutDossier"/>
+                <TextBlock Grid.Row="13" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.CodeStatutDossier, TargetNullValue=''}"/>
+
+                <TextBlock Grid.Row="14" Grid.Column="0" Style="{StaticResource Lbl}" Text="Statut_Dossier"/>
+                <TextBlock Grid.Row="14" Grid.Column="1" Style="{StaticResource Val}" Text="{Binding Result.Statut_Dossier, TargetNullValue=''}"/>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

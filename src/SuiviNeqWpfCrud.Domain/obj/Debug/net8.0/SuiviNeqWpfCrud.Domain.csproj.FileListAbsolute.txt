@@ -1,0 +1,12 @@
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.csproj.AssemblyReference.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.AssemblyInfoInputs.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.AssemblyInfo.cs
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.deps.json
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\bin\Debug\net8.0\SuiviNeqWpfCrud.Domain.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\refint\SuiviNeqWpfCrud.Domain.dll
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\SuiviNeqWpfCrud.Domain.pdb
+C:\Users\sonic\Downloads\SuiviNeqWpfCrud\SuiviNeqWpfCrud\src\SuiviNeqWpfCrud.Domain\obj\Debug\net8.0\ref\SuiviNeqWpfCrud.Domain.dll
